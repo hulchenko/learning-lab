@@ -23,7 +23,7 @@ const {
   allowInsecurePrototypeAccess,
 } = require('@handlebars/allow-prototype-access');
 const MONGODB_URI =
-  'mongodb+srv://hulchenko:Qfq7Z6lPeT0knZmg@cluster0.27fbk.mongodb.net/shop';
+  'mongodb+srv://hulchenko:DB_PASSWORD@cluster0.27fbk.mongodb.net/shop';
 const app = express(); //our application
 
 //Handlebars setup

@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+.cache/
+dist/
+build/
+.env
+.env.*
+*.tfvars
+*.log
+*.db
+*.zip
+.aws-sam/
+aws-photo-album/src/aws-exports.js
+aws-photo-album/amplify/team-provider-info.json
